@@ -140,3 +140,58 @@ footer {
   font-size: .8em;
   padding: 1em;
 }
+
+
+/* wide screens (think desktop) */
+@media (min-width: 800px) {
+  nav ul li {
+    flex: none;
+  }
+  nav ul {
+    justify-content: center;
+  }
+
+  main img {
+    margin: 0 1em 1em 0;
+  }
+
+  header p {
+    display: block;
+  }
+
+  main, h2, h3 {
+    font-family: 'Stint Ultra Expanded', Georgia, serif;
+  }
+
+  h2, h3 {
+    font-weight: bold;
+  }
+
+  #container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .page-middle {
+    display: flex;
+    flex-flow: row;
+    flex-wrap: nowrap;
+  }
+
+  main {
+    flex-grow: 2;
+    line-height: 1.8em;
+    padding: 1em;
+    border: double 4px #EADDC4;
+    border-radius: 25px;
+    margin: 10px;
+  }
+
+  aside {
+    flex-grow: 1;
+    min-width: 300px;
+
+    padding-left: 3em;
+  }
+}
