@@ -15,5 +15,9 @@ main {
 
 /* narrower screens */
 @media (max-width: 600px) {
-  /* TODO: overwrite CSS
+  html {
+    background-color: #ecd6f9;
+
+    font-size: 120%;
+  }
 }
